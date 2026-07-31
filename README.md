@@ -1,4 +1,6 @@
 # OMT
+OpenSearch Migration Tool
+
 Containerized NodeJS tool that will help you migrate your ElasticSearch Indexes to OpenSearch.
 
 Intended to be used to migrate ElasticSearch v8.X to OpenSearch v3.X . May work for other versions, but not guaranteed.
